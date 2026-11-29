@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+   <script>
+const calculateDiscount = (p) => {
+    let discount = p*(0.10);
+    let Finalprice = p - discount;
+    return Finalprice;
+}
+console.log(calculateDiscount(1000));
+
+const calculateTax = (price) => {
+    return price*(0.14) + price;
+}
+console.log(calculateTax(500));
+
+const calculateAverage = (a,b,c) => {
+ return (a +b + c) / 3;
+}
+console.log(calculateAverage(80,90,100))
+
+const convertToHours = (m) => {
+ let hours = m/60 - (m%60)/60
+    let remaining = (m%60) ; 
+    return hours + " hours and " + remaining + " minutes ";
+    
+}
+console.log(convertToHours(150));
+
+const  calculateSalary = (salary) => {
+    let bonus = salary*0.15;
+    let deduction = salary*0.05;
+    let finalSalary = (salary+bonus) - deduction;
+    return finalSalary;
+}
+console.log(calculateSalary(10000)); 
+
+const calculatePerimeter = (w,l) => {
+    let totalWidth = w*2;
+    let totalHeight = l*2;
+    perimeter = totalHeight + totalWidth;
+    return perimeter;
+}
+console.log(calculatePerimeter(10,5)); 
+
+const formatFullName = (FirstName,LastName) => {
+    let UpdateFN = FirstName.trim().toUpperCase();
+    let UpdateLN = LastName.trim().toUpperCase();
+    return (UpdateFN + " " + UpdateLN);
+    
+}
+console.log(formatFullName("  john  ","  doe  ")); 
+
+const converTemp = (celsius) => {
+let temp = ((celsius*9) /5) +32
+return temp;
+}
+console.log(converTemp(25));
+
+const generateProductCode = (name,ID) => {
+    let code = name.trim().replace(" ","-").toUpperCase();
+    return code + "-" + ID;
+}
+console.log(generateProductCode("  gaming mouse  ", 105));
+   </script> 
+
+</body>
+</html>
+
+
