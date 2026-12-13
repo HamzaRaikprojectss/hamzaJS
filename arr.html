@@ -14,9 +14,20 @@
  <label for="">SELECT YOUR University</label>
     <select name="" id="uni"> </select> 
 
-    <p id="prog"></p>
+
+   <hr>
+
+    <p style="margin: 40px;"  id="prog"></p>
+<hr>
 
 
+ <h2 >AVAILABLE MOVIES ARE:</H2>
+    <p  style="margin: 40px;"     id="movie"> </p>
+
+<hr>
+    <p style= "margin: 40px; color: blue; font-size: x-large; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"  id="inst"></p>
+
+<hr>
 
     <script>
         // 1. Electronic Devices
@@ -214,7 +225,16 @@ const phoneModels = [
     "Oppo Reno 11", "Oppo A78", "Vivo V30",
     "Vivo Y27", "Honor X9b", "Honor 90",
     "Nokia G42", "Motorola Edge 40"
-];
+]; 
+let willBuy = []
+let willnotBuy = []
+for (const phoneNo in phoneModels) {
+    debugger
+    if (phoneModels[phoneNo].includes("Galaxy")) {
+        console.log(`${phoneModels[phoneNo]} is out of budget`);
+    }
+       
+} 
 
 // 17. Musical Instruments
 const instruments = [
@@ -222,7 +242,9 @@ const instruments = [
     "Saxophone", "Trumpet", "Cello", "Harp", "Clarinet",
     "Accordion", "Banjo", "Mandolin", "Harmonica", "Oboe",
     "Trombone", "Ukulele", "Bass Guitar", "Tambourine", "Oud"
-];
+]; 
+
+instruments.length>22? inst.innerHTML = "there's too much instruments" : inst.innerHTML = "bring your band!";
 
 // 18. Universities
 const universities = [
@@ -252,6 +274,11 @@ const codeEditors = [
     "Cursor", "Zed", "Fleet"
 ];
 
+//for (let i = 0; i < codeEditors.length; i++) {
+  //  debugger
+    //console.log(codeEditors[i]);    
+//}
+
 // 20. Movies
 const movies = [
     "The Lion King", "Finding Nemo", "Toy Story",
@@ -262,6 +289,13 @@ const movies = [
     "The Pursuit of Happyness", "The Terminal",
     "Home Alone", "Cast Away", "The Martian"
 ];
+ 
+//for (let i = 0; i < movies.length; i++) {
+   // debugger 
+    //movie.innerHTML += '<li>' + movies[i] + '</li>';  
+//}
+
+
 
     </script>
 </body>
